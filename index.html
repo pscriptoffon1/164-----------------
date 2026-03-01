@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>анимация самолёта</title>
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            background-image: url(https://img.freepik.com/free-photo/pattern-with-clouds-blue-background_1268-31791.jpg?w=360);
+            overflow: hidden;
+
+        }
+
+        .wave-line {
+            position: absolute;
+            top: 50%;
+            left: 0;
+            width: 100%;
+            transform: translateY(-50%);
+        }
+
+        .fly {
+            position: absolute;
+            left: 10%;
+            top: 35%;
+            transform: translate(-50%, -50%);
+            width: 100px;
+        }
+
+        .ob1 {
+            position: absolute;
+            left: 40%;
+            top: 45%;
+            transform: translate(-50%, -50%);
+            width: 200px;
+        }
+
+        
+        .ob2 {
+            position: absolute;
+            left: 80%;
+            top: 45%;
+            transform: translate(-50%, -50%);
+            width: 200px;
+        }
+
+        svg {
+            width: 100%;
+            height: 150px;
+        }
+
+        path {
+            fill: none;
+            stroke: rgb(125, 127, 206);
+            stroke-width: 5;
+        }
+
+        .fly {
+            width: 10%;
+            height: 150px;
+
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="wave-line">
+        <svg viewBox="">
+            <path d="
+            M0 100
+            Q100 20 200 100
+            T400 100
+            T600 100
+            T800 100
+            T1000 100
+            T1200 100
+            T1400 100
+            T1600 100
+        " />
+        </svg>
+        <img class="fly"
+            src="https://png.pngtree.com/png-clipart/20211128/original/pngtree-cartoon-style-tourist-airliner-airplane-png-image_6951846.png"
+            alt="">
+        <img class="ob1"
+            src="https://abrakadabra.fun/uploads/posts/2022-01/1643099649_1-abrakadabra-fun-p-oblaka-v-na-prozrachnom-fone-1.png"
+            alt="">
+
+             <img class="ob2"
+            src="https://abrakadabra.fun/uploads/posts/2022-01/1643099649_1-abrakadabra-fun-p-oblaka-v-na-prozrachnom-fone-1.png"
+            alt="">
+    </div>
+</body>
+
+</html>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"
+    integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+<script type="text/javascript" src="script.js"></script>
